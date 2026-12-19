@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Blog — The Baker Journal | Skateboard Guides, Culture &amp; Gear</title>
+<meta name="description" content="The Baker Journal — best skateboard decks of 2026, beginner guides, wheel advice, maintenance tips and skate culture stories." />
+<style>
+  html,body{background:#f4ede3}
+  #pageTransition{position:fixed;inset:0;z-index:4000;background:#161210}
+  #pageTransition.is-covering{transform:translateY(0)}
+  #pageTransition:not(.is-covering):not(.is-below){transform:translateY(-101%)}
+  #pageTransition.is-below{transform:translateY(101%);transition:none}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="pages.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23c1440e'/><text x='50' y='68' font-size='58' font-family='Arial Black' font-weight='900' text-anchor='middle' fill='%23f6efe4'>B</text></svg>" />
+</head>
+<body data-page="blog">
+<div id="pageTransition" class="page-transition is-covering" aria-hidden="true">
+  <div class="page-transition__inner"><span class="page-transition__word">BAKER</span><span class="page-transition__bar"><i></i></span></div>
+</div>
+<div id="chrome-top"></div>
+
+<!-- ============ PAGE HERO ============ -->
+<section class="page-hero">
+  <div class="page-hero__bg">
+    <img src="https://images.pexels.com/photos/13326342/pexels-photo-13326342.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1920&h=820" alt="Skaters at a graffiti-covered skatepark" fetchpriority="high" data-parallax-img="0.1" />
+  </div>
+  <div class="page-hero__scrim"></div>
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+      <span aria-current="page">Blog</span>
+    </nav>
+    <h1>THE BAKER <em>JOURNAL</em></h1>
+    <p class="lead">Gear tests, beginner guides and stories from the streets — written by riders, for riders.</p>
+  </div>
+</section>
+
+<!-- ============ BLOG GRID ============ -->
+<section class="sub-block page-main">
+  <div class="container">
+    <div id="featuredArticle" data-reveal="scale"></div>
+    <div class="blog-filters" id="blogFilters" data-reveal="up">
+      <button class="chip is-active" data-blog-cat="All">All Stories</button>
+      <button class="chip" data-blog-cat="Gear">Gear</button>
+      <button class="chip" data-blog-cat="Guide">Guides</button>
+      <button class="chip" data-blog-cat="Hardware">Hardware</button>
+      <button class="chip" data-blog-cat="Care">Care</button>
+      <button class="chip" data-blog-cat="Culture">Culture</button>
+      <button class="chip" data-blog-cat="Studio">Studio</button>
+    </div>
+
+    <div class="blog-full-grid" id="blogGridFull"></div>
+
+    <div class="cta-band" style="margin-top:clamp(44px,6vw,80px)" data-reveal="scale">
+      <div>
+        <h2>GOT A STORY?</h2>
+        <p>We publish guest photographers, writers and spot guides from the Baker community. Pitch us your city.</p>
+      </div>
+      <a href="contact.html" class="btn btn--dark magnetic" data-magnetic>Pitch The Journal
+        <svg class="arrow" viewBox="0 0 24 24"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER BAND ============ -->
+<section class="sub-block" style="padding-top:0">
+  <div class="container">
+    <div class="news-band" data-reveal="scale">
+      <div>
+        <p class="eyebrow eyebrow--light">The Journal, Weekly</p>
+        <h2>NEVER MISS<br /><em>A NEW STORY</em></h2>
+        <p>Gear tests, spot guides and rider interviews — one email every Friday. Join 40,000+ readers.</p>
+      </div>
+      <form data-newsletter novalidate>
+        <div class="field">
+          <label for="blogNewsEmail">Email address</label>
+          <input type="email" id="blogNewsEmail" placeholder="your@email.com" />
+          <span class="field__error"></span>
+        </div>
+        <button class="btn btn--primary magnetic" data-magnetic type="submit">Subscribe
+          <svg class="arrow" viewBox="0 0 24 24"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></button>
+        <p class="form-success" data-newsletter-success hidden>You're in — see you Friday ✦</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<div id="chrome-bottom"></div>
+
+<script src="transition.js" defer></script>
+<script src="chrome.js" defer></script>
+<script src="script.js" defer></script>
+<script src="pages.js" defer></script>
+</body>
+</html>

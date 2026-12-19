@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shop — Baker Skateboards | Decks, Completes, Wheels &amp; Apparel</title>
+<meta name="description" content="Shop the full Baker Skateboards range — premium completes, 7-ply maple decks, wheels, trucks, bearings, accessories and apparel." />
+<style>
+  html,body{background:#f4ede3}
+  #pageTransition{position:fixed;inset:0;z-index:4000;background:#161210}
+  #pageTransition.is-covering{transform:translateY(0)}
+  #pageTransition:not(.is-covering):not(.is-below){transform:translateY(-101%)}
+  #pageTransition.is-below{transform:translateY(101%);transition:none}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="pages.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23c1440e'/><text x='50' y='68' font-size='58' font-family='Arial Black' font-weight='900' text-anchor='middle' fill='%23f6efe4'>B</text></svg>" />
+</head>
+<body data-page="shop">
+<div id="pageTransition" class="page-transition is-covering" aria-hidden="true">
+  <div class="page-transition__inner"><span class="page-transition__word">BAKER</span><span class="page-transition__bar"><i></i></span></div>
+</div>
+<div id="chrome-top"></div>
+
+<!-- ============ PAGE HERO ============ -->
+<section class="page-hero">
+  <div class="page-hero__bg">
+    <img src="https://images.pexels.com/photos/5157221/pexels-photo-5157221.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1920&h=820" alt="A row of Baker complete skateboards" fetchpriority="high" data-parallax-img="0.1" />
+  </div>
+  <div class="page-hero__scrim"></div>
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+      <span aria-current="page" id="shopCrumb">Shop</span>
+    </nav>
+    <h1>THE <em>SHOP</em></h1>
+    <p class="lead" id="shopCatTitle">Every deck, complete and component we make — pressed, tested and rider-approved.</p>
+  </div>
+</section>
+
+<!-- ============ SHOP GRID ============ -->
+<section class="section shop page-main">
+  <div class="container">
+    <div class="shop-page__top">
+      <p class="result-count" id="resultCount">Showing the full Baker catalogue</p>
+      <div class="shop-page__controls">
+        <div class="field field--select">
+          <label for="categoryFilter">Category</label>
+          <select id="categoryFilter">
+            <option value="all">All products</option>
+            <option value="Complete">Complete</option>
+            <option value="Deck">Decks</option>
+            <option value="Wheels">Wheels</option>
+            <option value="Trucks">Trucks</option>
+            <option value="Bearings">Bearings</option>
+            <option value="Accessories">Accessories</option>
+            <option value="Apparel">Apparel</option>
+          </select>
+        </div>
+        <div class="field field--select">
+          <label for="sortSelect">Sort by</label>
+          <select id="sortSelect">
+            <option value="featured">Featured</option>
+            <option value="low">Price: low → high</option>
+            <option value="high">Price: high → low</option>
+            <option value="rating">Top rated</option>
+            <option value="new">Newest</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="chips" id="quickChips">
+      <button class="chip is-active" data-chip="all">All</button>
+      <button class="chip" data-chip="Complete">Completes</button>
+      <button class="chip" data-chip="Deck">Decks</button>
+      <button class="chip" data-chip="Wheels">Wheels</button>
+      <button class="chip" data-chip="Trucks">Trucks</button>
+      <button class="chip" data-chip="Bearings">Bearings</button>
+      <button class="chip" data-chip="Accessories">Accessories</button>
+      <button class="chip" data-chip="Apparel">Apparel</button>
+    </div>
+
+    <div class="cat-tiles" data-reveal="up">
+      <a class="cat-tile" href="shop.html?cat=Complete"><img src="https://images.pexels.com/photos/5157221/pexels-photo-5157221.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=500&h=650" alt="Complete skateboards"><span>Completes</span></a>
+      <a class="cat-tile" href="shop.html?cat=Deck"><img src="https://images.pexels.com/photos/12612339/pexels-photo-12612339.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=500&h=650" alt="Skateboard decks"><span>Decks</span></a>
+      <a class="cat-tile" href="shop.html?cat=Wheels"><img src="https://images.pexels.com/photos/7936459/pexels-photo-7936459.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=500&h=650" alt="Skateboard wheels"><span>Wheels</span></a>
+      <a class="cat-tile" href="shop.html?cat=Trucks"><img src="https://images.pexels.com/photos/13694031/pexels-photo-13694031.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=500&h=650" alt="Skateboard trucks"><span>Trucks</span></a>
+      <a class="cat-tile" href="shop.html?cat=Bearings"><img src="https://images.pexels.com/photos/3371219/pexels-photo-3371219.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=500&h=650" alt="Skateboard bearings"><span>Bearings</span></a>
+      <a class="cat-tile" href="shop.html?cat=Accessories"><img src="https://images.pexels.com/photos/10197241/pexels-photo-10197241.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=500&h=650" alt="Skateboard accessories"><span>Accessories</span></a>
+      <a class="cat-tile" href="shop.html?cat=Apparel"><img src="https://images.pexels.com/photos/7644910/pexels-photo-7644910.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=500&h=650" alt="Skateboard apparel"><span>Apparel</span></a>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+    <p class="empty" id="emptyState" hidden>No products match this filter yet — try another category.</p>
+
+    <div class="center">
+      <button class="btn btn--dark magnetic" data-magnetic id="viewAllBtn"><span id="viewAllLabel">View All Products</span>
+        <svg class="arrow" viewBox="0 0 24 24"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+
+    <!-- Customizer promo -->
+    <div class="shop-promo" data-reveal="scale">
+      <div class="shop-promo__body">
+        <p class="eyebrow eyebrow--light">Baker Custom Studio</p>
+        <h2>WANT A <em>ONE-OF-ONE</em> BOARD?</h2>
+        <p>Open the interactive 3D customizer — pick your deck colour, graphic, wheels, trucks and griptape, then add your exact setup to the bag.</p>
+        <a href="index.html#showcase" class="btn btn--primary magnetic" data-magnetic>Build Your Board
+          <svg class="arrow" viewBox="0 0 24 24"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div class="shop-promo__media">
+        <img src="https://images.pexels.com/photos/4889135/pexels-photo-4889135.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1000&h=800" alt="Artist drawing a custom skateboard deck" loading="lazy" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST + BESTSELLERS + NEWSLETTER ============ -->
+<section class="sub-block" style="padding-top:0">
+  <div class="container">
+    <div class="trust-strip" data-reveal="up">
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+        <div><strong>Free Shipping</strong><span>On all orders over $150</span></div>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+        <div><strong>Lifetime Warranty</strong><span>Delamination &amp; truck bends</span></div>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
+        <div><strong>30-Day Returns</strong><span>No-questions refunds</span></div>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24"><path d="M4 13a8 8 0 0 1 16 0"/><rect x="3" y="13" width="4" height="6" rx="2"/><rect x="17" y="13" width="4" height="6" rx="2"/><path d="M20 19a3 3 0 0 1-3 3h-3"/></svg>
+        <div><strong>Rider Support</strong><span>Real skaters, 7 days a week</span></div>
+      </div>
+    </div>
+
+    <div class="section-title-row">
+      <div>
+        <p class="eyebrow" data-reveal="left">Top Rated</p>
+        <h2 class="h2" data-reveal="left">BEST<em>SELLERS</em></h2>
+      </div>
+      <p class="section-head__text" data-reveal="right">The boards and hardware our riders keep coming back for — swipe to explore.</p>
+    </div>
+    <div class="best-strip" id="bestStrip"></div>
+
+    <div class="news-band" data-reveal="scale">
+      <div>
+        <p class="eyebrow eyebrow--light">Join the crew</p>
+        <h2>GET 20% OFF<br /><em>YOUR FIRST ORDER</em></h2>
+        <p>Drops, restocks and rider stories — straight to your inbox. No spam, ever.</p>
+      </div>
+      <form data-newsletter novalidate>
+        <div class="field">
+          <label for="shopNewsEmail">Email address</label>
+          <input type="email" id="shopNewsEmail" placeholder="your@email.com" />
+          <span class="field__error"></span>
+        </div>
+        <button class="btn btn--primary magnetic" data-magnetic type="submit">Subscribe
+          <svg class="arrow" viewBox="0 0 24 24"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></button>
+        <p class="form-success" data-newsletter-success hidden>You're in — check your inbox for the code ✦</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<div id="chrome-bottom"></div>
+
+<script src="transition.js" defer></script>
+<script src="chrome.js" defer></script>
+<script src="script.js" defer></script>
+<script src="pages.js" defer></script>
+</body>
+</html>

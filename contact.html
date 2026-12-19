@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact Us — Baker Skateboards | Help, Orders &amp; Custom Decks</title>
+<meta name="description" content="Get in touch with Baker Skateboards — order help, tracking, returns, custom deck requests and sponsorships. London HQ, reply within one working day." />
+<style>
+  html,body{background:#f4ede3}
+  #pageTransition{position:fixed;inset:0;z-index:4000;background:#161210}
+  #pageTransition.is-covering{transform:translateY(0)}
+  #pageTransition:not(.is-covering):not(.is-below){transform:translateY(-101%)}
+  #pageTransition.is-below{transform:translateY(101%);transition:none}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="pages.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23c1440e'/><text x='50' y='68' font-size='58' font-family='Arial Black' font-weight='900' text-anchor='middle' fill='%23f6efe4'>B</text></svg>" />
+</head>
+<body data-page="contact">
+<div id="pageTransition" class="page-transition is-covering" aria-hidden="true">
+  <div class="page-transition__inner"><span class="page-transition__word">BAKER</span><span class="page-transition__bar"><i></i></span></div>
+</div>
+<div id="chrome-top"></div>
+
+<!-- ============ PAGE HERO ============ -->
+<section class="page-hero">
+  <div class="page-hero__bg">
+    <img src="https://images.pexels.com/photos/10329149/pexels-photo-10329149.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1920&h=820" alt="Skater riding through the city streets" fetchpriority="high" data-parallax-img="0.1" />
+  </div>
+  <div class="page-hero__scrim"></div>
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+      <span aria-current="page">Contact</span>
+    </nav>
+    <h1>TALK TO <em>THE CREW</em></h1>
+    <p class="lead">Orders, returns, custom decks, sponsorships or just a good spot recommendation — we reply within one working day.</p>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="sub-block page-main" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info" data-reveal="left">
+        <div class="info-tile">
+          <span class="info-tile__icon"><svg viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+          <div><h3>Visit The Shop</h3><p>Unit 7, Shoreditch Yards<br />London E2, Great Britain</p></div>
+        </div>
+        <div class="info-tile">
+          <span class="info-tile__icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></span>
+          <div><h3>Email Us</h3><a href="mailto:hello@bakerskateboards.com">hello@bakerskateboards.com</a><br /><a href="mailto:team@bakerskateboards.com">team@bakerskateboards.com (sponsorships)</a></div>
+        </div>
+        <div class="info-tile">
+          <span class="info-tile__icon"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></span>
+          <div><h3>Call The Warehouse</h3><a href="tel:+441234567890">+44 1234 567 890</a></div>
+        </div>
+        <div class="info-tile">
+          <span class="info-tile__icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <div><h3>Opening Hours</h3><p>Mon – Fri · 09:00 – 18:00 GMT<br />Sat · 10:00 – 16:00 · Sun closed (we skate)</p></div>
+        </div>
+        <button class="btn btn--outline magnetic" data-magnetic data-open-design style="justify-content:center">
+          Start A Custom Deck Request
+          <svg class="arrow" viewBox="0 0 24 24"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+
+      <div class="contact-form-card" data-reveal="right">
+        <p class="eyebrow">Support</p>
+        <h2>SEND US A MESSAGE</h2>
+        <p>Fill in the form and the right person will get back to you — usually within a few hours on weekdays.</p>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="cName">Full name</label>
+              <input type="text" id="cName" placeholder="Alex Turner" />
+              <span class="field__error"></span>
+            </div>
+            <div class="field">
+              <label for="cEmail">Email address</label>
+              <input type="email" id="cEmail" placeholder="alex@email.com" />
+              <span class="field__error"></span>
+            </div>
+            <div class="field field--full">
+              <label for="cTopic">Topic</label>
+              <select id="cTopic">
+                <option value="">Choose a topic…</option>
+                <option>Order &amp; delivery help</option>
+                <option>Track my order</option>
+                <option>Returns &amp; refunds</option>
+                <option>Custom deck request</option>
+                <option>Warranty claim</option>
+                <option>Sponsorship / team</option>
+                <option>Press &amp; collaborations</option>
+                <option>Something else</option>
+              </select>
+              <span class="field__error"></span>
+            </div>
+            <div class="field field--full">
+              <label for="cMessage">Message</label>
+              <textarea id="cMessage" rows="5" placeholder="Tell us how we can help — include your order number if you have one."></textarea>
+              <span class="field__error"></span>
+            </div>
+          </div>
+          <button type="submit" class="btn btn--primary magnetic" data-magnetic style="margin-top:18px">Send Message
+            <svg class="arrow" viewBox="0 0 24 24"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></button>
+          <p class="form-note" id="contactSuccess" hidden>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12.5l5 5L20 6.5"/></svg>
+            Message sent! Check your inbox for a confirmation.
+          </p>
+        </form>
+      </div>
+    </div>
+
+    <!-- Location band -->
+    <div class="map-band" style="margin-top:clamp(44px,6vw,80px)" data-reveal="scale">
+      <img src="https://images.pexels.com/photos/28637776/pexels-photo-28637776.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1800&h=700" alt="Skateboarders at sunset near the Baker London skate spots" loading="lazy" />
+      <div class="map-band__card">
+        <h3>FIND THE CREW</h3>
+        <p>We skate the South Bank and Shoreditch plazas most mornings — drop by, say hi and test any deck in the rack.</p>
+        <a href="https://maps.google.com/?q=Shoreditch+London" target="_blank" rel="noopener" class="btn btn--dark btn--sm magnetic" data-magnetic>Open In Maps
+          <svg class="arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <div style="margin-top:clamp(56px,7vw,100px)">
+      <div class="section-head section-head--center">
+        <div>
+          <p class="eyebrow" data-reveal="up">Quick Answers</p>
+          <h2 class="h2" data-reveal="up">FREQUENTLY ASKED <em>QUESTIONS</em></h2>
+        </div>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item" data-reveal="up">
+          <button class="faq-q">How long does delivery take?
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="faq-a"><p>UK orders arrive in 1–2 working days, Europe in 2–4 days and the rest of the world in 4–8 days. Orders over $150 ship free, and every board is packed in a reinforced skate box.</p></div>
+        </div>
+        <div class="faq-item" data-reveal="up">
+          <button class="faq-q">Are the complete skateboards ready to ride?
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="faq-a"><p>Yes. Every complete is fully assembled, gripped and tuned by our workshop team — trucks tightened, bearings spun and wheels checked. Take it out of the box and straight to the spot.</p></div>
+        </div>
+        <div class="faq-item" data-reveal="up">
+          <button class="faq-q">What is your returns policy?
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="faq-a"><p>You have 30 days to return unused products in original packaging for a full refund. Decks with grip tape applied can only be returned if faulty. Start a return from the Help Centre or email us with your order number.</p></div>
+        </div>
+        <div class="faq-item" data-reveal="up">
+          <button class="faq-q">How do custom decks work?
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="faq-a"><p>Use the 3D Custom Studio to design your colours and components instantly, or send your own artwork through the custom design form. Our studio replies within 2 working days with a quote and digital proof; production takes 3–4 weeks.</p></div>
+        </div>
+        <div class="faq-item" data-reveal="up">
+          <button class="faq-q">Do Baker decks have a warranty?
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="faq-a"><p>Every Baker deck carries a lifetime delamination warranty and our trucks are guaranteed against bending. Normal wear, snap from impact and razor tail are part of skating — but if the glue fails, we replace the deck.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ALT CONTACT + RESPONSE + WHOLESALE ============ -->
+<section class="sub-block" style="padding-top:0">
+  <div class="container">
+    <div class="section-title-row">
+      <div>
+        <p class="eyebrow" data-reveal="left">Prefer To Chat?</p>
+        <h2 class="h2" data-reveal="left">OTHER WAYS TO <em>REACH US</em></h2>
+      </div>
+      <p class="section-head__text" data-reveal="right">Same crew, same answers — pick whichever channel suits you best.</p>
+    </div>
+    <div class="alt-contact">
+      <div class="alt-tile" data-reveal="up">
+        <span class="alt-tile__icon"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-5.2A8 8 0 1 1 21 12Z"/><path d="M9 9.5c.5 2.5 3 5 5.5 5.5l1-1.5 2.5 1"/></svg></span>
+        <h3>WhatsApp</h3>
+        <p>Fastest for order questions — usually answered within the hour during shop hours.</p>
+        <button class="link-btn" data-demo-toast="Opening WhatsApp chat… (demo)">Start Chat <svg viewBox="0 0 24 24"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></button>
+      </div>
+      <div class="alt-tile" data-reveal="up" data-delay="100">
+        <span class="alt-tile__icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></span>
+        <h3>Instagram DM</h3>
+        <p>Send us your clips, spot photos and setup questions — the team reads every message.</p>
+        <button class="link-btn" data-demo-toast="Opening Instagram DM… (demo)">Message Us <svg viewBox="0 0 24 24"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></button>
+      </div>
+      <div class="alt-tile" data-reveal="up" data-delay="200">
+        <span class="alt-tile__icon"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3.2A8 8 0 1 1 21 12Z"/><circle cx="9" cy="12" r=".8" fill="currentColor"/><circle cx="12.5" cy="12" r=".8" fill="currentColor"/><circle cx="16" cy="12" r=".8" fill="currentColor"/></svg></span>
+        <h3>Live Chat</h3>
+        <p>Talk to a rider on the support team in real time — Mon to Fri, 9am to 6pm GMT.</p>
+        <button class="link-btn" data-demo-toast="Connecting you to the Baker crew… (demo)">Open Live Chat <svg viewBox="0 0 24 24"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+
+    <div class="resp-strip" data-reveal="scale">
+      <div class="stat"><strong>&lt; 4h</strong><span>Avg. first reply</span></div>
+      <div class="stat"><strong>98<i>%</i></strong><span>Resolved first contact</span></div>
+      <div class="stat"><strong>38</strong><span>Countries shipped</span></div>
+      <div class="stat"><strong>30<i>d</i></strong><span>Returns window</span></div>
+    </div>
+
+    <div class="cta-band" style="margin-top:clamp(36px,5vw,60px)" data-reveal="scale">
+      <div>
+        <h2>WHOLESALE &amp; TEAM ORDERS</h2>
+        <p>Shops, schools and teams — trade pricing on 10+ decks, custom team graphics and priority production slots.</p>
+      </div>
+      <a href="mailto:team@bakerskateboards.com" class="btn btn--dark magnetic" data-magnetic>Talk To The Team
+        <svg class="arrow" viewBox="0 0 24 24"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<div id="chrome-bottom"></div>
+
+<script src="transition.js" defer></script>
+<script src="chrome.js" defer></script>
+<script src="script.js" defer></script>
+<script src="pages.js" defer></script>
+</body>
+</html>
